@@ -31,7 +31,7 @@ Any papers listed as *in preparation* are a reminder to me of projects I am work
 
 **166.** "*Bayesian calibration of a regional optical potential and propagation of optical model uncertainty through compound nucleus calculations*, Samuel Sullivan, Paul Stevenson, Kyle Beyer, Filomena Nunes,  James Benstead, and Lee Morgan, *[submitted to Phys. Rev. C](https://authors.aps.org/Submissions/status?accode=CQ11059&author=Sullivan&commit=Submit)*, [arXiv: 2609.20120](https://arxiv.org/abs/2609.20120) ✅ 
 
-**165.** "*Assessing the need for quantum algorithms through a nuclear many‑body physics example*", James Benstead and Paul Stevenson, Discover Applied Science, [*in press*](https://doi.org/10.1007/s42452-026-10080-7) ✅ 
+**165.** "*Assessing the need for quantum algorithms through a nuclear many‑body physics example*", James Benstead and Paul Stevenson, [Discover Applied Science, *in press*](https://doi.org/10.1007/s42452-026-10080-7) ✅ 
 
 **164.** "*Reaction rates with temperature-dependent cross sections: A quantum dynamical microscopic model for the neutron capture reaction on the <sup>188</sup>Os target*", Nicholas Lightfoot, Alexis Diaz-Torres, and Paul Stevenson, [Eur. Phys. J. A 62, 229 (2026)](https://doi.org/10.1140/epja/s10050-026-02009-w) ✅ [arXiv: 2509.12404](https://arxiv.org/abs/2509.12404) ✅
 
