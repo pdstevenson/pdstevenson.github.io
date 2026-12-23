@@ -11,11 +11,13 @@ A ✅ following a link indicates freely-available content.  Links followed by �
 
 Any papers listed as *in preparation* are a reminder to me of projects I am working on, more than any promise of a paper that I'll actually finish writing
 
-**175.** "*Bayesian calibration of a regional optical potential and uncertainty-quantified predictions for compound nucleus reactions*", Samuel Sullivan, Filomena Nunes, Kyle Beyer, Paul Stevenson, James Benstead, and Lee Morgan, *in preparation for proceedings of CNR'26*
+**176.** "*Bayesian calibration of a regional optical potential and uncertainty-quantified predictions for compound nucleus reactions*", Samuel Sullivan, Filomena Nunes, Kyle Beyer, Paul Stevenson, James Benstead, and Lee Morgan, *in preparation for proceedings of CNR'26*
 
-**174.** "*Quantum Simulation of Heavy Two-Nucleon Systems Using Compact Slater Determinant-to-Qubit Mapping*", Chandan Sarma and Paul Stevenson, *submitted to Acta Phys. Polonica B Proc. Suppl.*
+**175.** "*Quantum Simulation of Heavy Two-Nucleon Systems Using Compact Slater Determinant-to-Qubit Mapping*", Chandan Sarma and Paul Stevenson, *submitted to Acta Phys. Polonica B Proc. Suppl.*
 
-**173.** "*Quantum Computing in Low Energy Nuclear Physics*", Paul Stevenson, Lloyd La Ronde, and Chandan Sarma, *submitted to Proceedings of Science (PoS)* 
+**174.** "*Quantum Computing in Low Energy Nuclear Physics*", Paul Stevenson, Lloyd La Ronde, and Chandan Sarma, *submitted to Proceedings of Science (PoS)* 
+
+**173.** "*Simulating Nuclei with Quantum Computers*", Denis Lacroix, Arnau Rios, and Paul Stevenson, *submitted to Nuclear Physics News International*
 
 **172.** "*Reconciling anomalous quadrupole deformation with Coulomb excitation of <sup>200,202</sup>Hg*", G. Willmott, J. Henderson, J. Heery P. Stevenson, D. T. Doherty, A. Ertoprak, B. P. Kay, L. Morrison, C. Müller-Gatermann, C. O’Shea, P. H. Regan, W. Reviol, D. M. Rhodes, R. Russell, N. Sensharma, D. Seweryniak, M. Siciliano, R. S. Sidhu, I. Tolstukhin, C. Y. Wu, [arXiv: 2610.28202](https://arxiv.org/abs/2610.28202) ✅
 
